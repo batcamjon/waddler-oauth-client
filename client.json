@@ -1,0 +1,8 @@
+{
+  "client_id": "https://batcamjon.github.io/waddler-oauth-client/client.json",
+  "client_name": "Waddler",
+  "redirect_uris": ["http://127.0.0.1:38917/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
